@@ -1,5 +1,5 @@
 # One image, two roles: the site and the transcription worker.
-FROM docker.io/library/python:3.12-slim-bookworm@sha256:935c3c5b12357a7e10caa9c1e6ca5692344d97cf229832ef584be2cec9fc03df
+FROM docker.io/library/python:3.15-slim-bookworm@sha256:703fe652e2a2e47adbeaad9e7513221004a80f013c7c2e01a5ddccf2854c43cc
 
 # ffmpeg does every transcode; git versions data/ from inside the container.
 RUN apt-get update && apt-get install -y --no-install-recommends \
